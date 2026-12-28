@@ -84,7 +84,9 @@ function renderHabits() {
     }).join("");
     updateSummary();
 }
+loadHabits();
 renderHabits();
+
 
 function toggleHabit(id) {
     const today = new Date().toLocaleDateString("en-CA");
@@ -98,7 +100,8 @@ function toggleHabit(id) {
     } else {
         habit.completedDates.push(today);
     }
-
+     
+    saveHabits();
     renderHabits();
 }
 function updateSummary() {
@@ -121,6 +124,8 @@ function deleteHabit(id) {
 
     if (confirmDelete) {
         habits = habits.filter(habit => habit.id !== id);
+
+        saveHabits();
 
         renderHabits();
     }
@@ -159,6 +164,7 @@ function addHabit() {
     };
 
     habits.push(newHabit);
+    saveHabits();
 
     renderHabits();
 
