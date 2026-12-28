@@ -267,3 +267,23 @@ footer {
     cursor: pointer;
     margin-top: 8px;
 }
+.quote-card {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#quoteText {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+#quoteAuthor {
+    font-size: 14px;
+    font-weight: bold;
+}

@@ -206,3 +206,22 @@ emojiOptions.forEach(button => {
         this.classList.add("selected");
     });
 });
+
+async function getDailyQuote() {
+    const quoteText = document.getElementById("quoteText");
+    const quoteAuthor = document.getElementById("quoteAuthor");
+
+    try {
+        const response = await fetch("https://dummyjson.com/quotes/random");
+        const data = await response.json();
+
+        quoteText.textContent = `"${data.quote}"`;
+        quoteAuthor.textContent = `— ${data.author}`;
+
+    } catch (error) {
+        quoteText.textContent = "Small steps every day lead to big results.";
+        quoteAuthor.textContent = "— Habitly";
+    }
+}
+
+getDailyQuote();
