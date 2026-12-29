@@ -62,6 +62,15 @@
                 <h2>07 🔥</h2>
                 <span>Days in a row</span>
             </div>
+            <div class="stat-card">
+    <h2 id="bestStreak">0</h2>
+    <p>🔥 Best Streak</p>
+</div>
+
+<div class="stat-card">
+    <h2 id="weeklyRate">0%</h2>
+    <p>📊 This Week</p>
+</div>
 
         </section>
 
@@ -92,6 +101,17 @@
     
     <p id="habitMessage"></p>
 </div>
+
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="done">Done Today</button>
+    <button class="filter-btn" data-filter="pending">Pending</button>
+</div>
+
+<section class="weekly-chart-section">
+    <h2>Weekly Progress</h2>
+    <div id="weeklyChart" class="weekly-chart"></div>
+</section>
 
 
            <div class="habit-grid" id="habitGrid">
